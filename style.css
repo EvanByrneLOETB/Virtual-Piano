@@ -1,0 +1,345 @@
+
+/* General Styling */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #faf7ef;
+    color: #222222;
+}
+
+/* Header */
+
+header {
+    background-color: #151515;
+    color: #d5b77c;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navigation */
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #d5b77c;
+}
+
+h3{
+    text-align: center;
+}
+
+/* Welcome Banner */
+
+.banner {
+    background-color: #292929;
+    color: white;
+    text-align: center;
+    padding: 20px 20px;
+}
+
+.banner h2 {
+    font-size: 40px;
+    color: #d5b77c;
+}
+
+.banner p {
+    font-size: 18px;
+}
+
+/* Content Sections */
+
+.content {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px;
+    border-bottom: 1px solid #cccccc;
+}
+
+.content h2 {
+    font-size: 28px;
+}
+
+.content p {
+    line-height: 1.6;
+}
+
+.content img {
+    width: 150px;
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+
+/* Images Sections */
+.image-row {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.image-row figure {
+    margin: 0;
+    text-align: center;
+}
+
+.image-row img {
+    width: 165px;
+    border-radius: 8px;
+    height: 200px;
+    object-fit: contain;
+}
+
+figure {
+    text-align: center;
+}
+
+figure img {
+    width: 350px;
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+figcaption {
+    font-size: 14px;
+    font-style: italic;
+    color: #555555;
+    margin-top: 10px;
+}
+
+/* Buttons */
+
+.button {
+    display: inline-block;
+    background-color: #151515;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.button:hover {
+    background-color: #d5b77c;
+    color: black;
+}
+
+/* Footer */
+
+footer {
+    background-color: #151515;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer a{
+    color: white;
+    text-decoration: none;
+}
+
+footer a:visited {
+    color: white;
+}
+
+footer a:hover {
+    color: #d5b77c
+}
+
+footer a:active {
+    color:white
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+div.gallery {
+    border: 1px solid #ccc;
+}
+
+div.gallery:hover {
+    border: 1px solid #777;
+}
+
+div.gallery img{
+    width: 100%;
+    height: auto;
+}
+
+div.desc {
+    padding: 15px;
+    text-align: center;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.responsive {
+    padding: 0 6px;
+    float: left;
+    width: 33.33333%;
+    margin-bottom: 20px;
+}
+
+
+@media only screen and (min-width: 701px) {
+    .responsive:nth-of-type(3n+1) {
+        clear: left;
+    }
+}
+
+@media only screen and (max-width: 700px) {
+    .responsive {
+        width: 49.99999%;
+        margin: 6px 0;
+    }
+}
+
+@media only screen and (max-width: 500px) {
+    .responsive {
+        width: 100%;
+    }
+}
+
+.clearfix:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+
+/* Famous Pianists */
+
+.pianist {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 30px 0;
+    border-bottom: 1px solid #cccccc;
+}
+
+.pianist img {
+    width: 220px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.pianist-info {
+    flex: 1;
+}
+
+.pianist-info h2 {
+    color: #80632e;
+    margin-top: 0;
+}
+
+.pianist-info p {
+    line-height: 1.6;
+}
+
+.pianist-info li {
+    margin-bottom: 8px;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+    .pianist {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .pianist-info {
+        width: 100%;
+    }
+}
+
+
+/* Virtual Piano */
+
+.piano {
+    display: flex;
+    justify-content: center;
+    background-color: #151515;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 30px auto;
+    max-width: 1000px;
+    overflow-x: auto;
+}
+
+/* White Piano Keys */
+
+.white-key {
+    flex-shrink: 0;
+    width: 55px;
+    height: 250px;
+    background-color: white;
+    color: black;
+    border: 1px solid #cccccc;
+    border-radius: 0 0 5px 5px;
+    cursor: pointer;
+    padding-top: 200px;
+    font-size: 18px;
+}
+
+/* Black Piano Keys */
+
+.black-key {
+    flex-shrink: 0;
+    width: 32px;
+    height: 150px;
+    background-color: #222222;
+    color: white;
+    border: 1px solid black;
+    border-radius: 0 0 5px 5px;
+    margin-left: -16px;
+    margin-right: -16px;
+    z-index: 1;
+    cursor: pointer;
+    padding-top: 100px;
+    font-size: 16px;
+}
+
+/* Pressed Keys */
+
+.white-key.active,
+.black-key.active {
+    background-color: #d5b77c;
+}
+
+/* Smaller Screens */
+
+@media (max-width: 900px) {
+    .piano {
+        justify-content: flex-start;
+    }
+}
+
+/* Piano Volume Controls */
+
+.piano-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    background-color: #151515;
+    color: #d5b77c;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+#volume {
+    width: 180px;
+    accent-color: #d5b77c;
+    cursor: pointer;
+}

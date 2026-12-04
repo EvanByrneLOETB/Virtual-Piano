@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piano World - Virtual Piano</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header and Navigation -->
+    <header id="top">
+        <h1>PianoWorld</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="history.html">History of Piano</a>
+            <a href="types.html">Types of Pianos</a>
+            <a href="impact.html">Impact on Music</a>
+            <a href="pianists.html">Famous Pianists</a>
+            <a href="piano.html">Virtual Piano</a>
+        </nav>
+    </header>
+    
+    <main>
+
+        <!-- Welcome Section -->
+        <section class="banner">
+            <h2>Virtual Piano</h2>
+
+            <p>Play our functional Virtual Piano!</p>
+        </section> 
+
+        <section class="content">
+
+
+<div class="piano-controls">
+    <label for="volume">Volume:</label>
+
+    <input type="range" id="volume"
+           min="0" max="100" value="50">
+
+    <span id="volume-value">50%</span>
+</div>
+
+<div class="piano">
+
+    <!-- First Octave -->
+
+    <button class="white-key" data-note="261.63" data-key="a">A</button>
+    <button class="black-key" data-note="277.18" data-key="w">W</button>
+
+    <button class="white-key" data-note="293.66" data-key="s">S</button>
+    <button class="black-key" data-note="311.13" data-key="e">E</button>
+
+    <button class="white-key" data-note="329.63" data-key="d">D</button>
+
+    <button class="white-key" data-note="349.23" data-key="f">F</button>
+    <button class="black-key" data-note="369.99" data-key="t">T</button>
+
+    <button class="white-key" data-note="392.00" data-key="g">G</button>
+    <button class="black-key" data-note="415.30" data-key="y">Y</button>
+
+    <button class="white-key" data-note="440.00" data-key="h">H</button>
+    <button class="black-key" data-note="466.16" data-key="u">U</button>
+
+    <button class="white-key" data-note="493.88" data-key="j">J</button>
+
+
+    <!-- Second Octave -->
+
+    <button class="white-key" data-note="523.25" data-key="k">K</button>
+    <button class="black-key" data-note="554.37" data-key="o">O</button>
+
+    <button class="white-key" data-note="587.33" data-key="l">L</button>
+    <button class="black-key" data-note="622.25" data-key="p">P</button>
+
+    <button class="white-key" data-note="659.25" data-key="z">Z</button>
+
+    <button class="white-key" data-note="698.46" data-key="x">X</button>
+    <button class="black-key" data-note="739.99" data-key="1">1</button>
+
+    <button class="white-key" data-note="783.99" data-key="c">C</button>
+    <button class="black-key" data-note="830.61" data-key="2">2</button>
+
+    <button class="white-key" data-note="880.00" data-key="v">V</button>
+    <button class="black-key" data-note="932.33" data-key="3">3</button>
+
+    <button class="white-key" data-note="987.77" data-key="b">B</button>
+
+    <button class="white-key" data-note="1046.50" data-key="n">N</button>
+
+</div>
+
+
+</section>
+
+
+        
+    </main>    
+    
+<script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>    
